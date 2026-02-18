@@ -1,0 +1,81 @@
+############################################################
+LEAGUE,BRASIL SERIE A 2026,BRA1,5
+############################################################
+TEAM,Palmeiras,87
+TEAM,Flamengo,86
+TEAM,Atlético Mineiro,84
+TEAM,Fluminense,83
+TEAM,Botafogo,82
+TEAM,Grêmio,82
+TEAM,Internacional,81
+TEAM,São Paulo,81
+TEAM,Athletico Paranaense,80
+TEAM,Fortaleza,80
+TEAM,Corinthians,79
+TEAM,Red Bull Bragantino,79
+TEAM,Bahia,78
+TEAM,Cruzeiro,77
+TEAM,Vasco,77
+TEAM,Santos,76
+TEAM,Goiás,74
+TEAM,Cuiabá,73
+TEAM,Coritiba,73
+TEAM,Vitória,72
+ENDLEAGUE
+
+############################################################
+LEAGUE,JOVENS PROMESSAS GLOBAL,YOUTH1,4
+############################################################
+TEAM,Endrick XI,82
+TEAM,Lamine Yamal XI,83
+TEAM,Jude Bellingham XI,86
+TEAM,Musiala XI,85
+TEAM,Wirtz XI,85
+TEAM,Arda Guler XI,83
+TEAM,João Neves XI,82
+TEAM,Vitor Roque XI,81
+TEAM,Marcos Leonardo XI,80
+TEAM,Savio XI,81
+ENDLEAGUE
+
+############################################################
+LEAGUE,LIBERTADORES MASTER,CONMEBOL1,5
+############################################################
+TEAM,Palmeiras,87
+TEAM,Flamengo,86
+TEAM,River Plate,85
+TEAM,Boca Juniors,84
+TEAM,Racing,83
+TEAM,Atlético Mineiro,84
+TEAM,Fluminense,83
+TEAM,Independiente del Valle,82
+TEAM,Estudiantes,81
+TEAM,Peñarol,80
+TEAM,Nacional,79
+TEAM,Colo Colo,78
+TEAM,Olimpia,77
+TEAM,Cerro Porteño,77
+TEAM,LDU,78
+TEAM,Barcelona SC,77
+ENDLEAGUE
+
+############################################################
+LEAGUE,CHAMPIONS ELITE MASTER,UEFA1,5
+############################################################
+TEAM,Manchester City,91
+TEAM,Real Madrid,90
+TEAM,Bayern Munich,89
+TEAM,Barcelona,88
+TEAM,PSG,88
+TEAM,Arsenal,87
+TEAM,Liverpool,87
+TEAM,Inter,86
+TEAM,Atlético Madrid,86
+TEAM,Milan,85
+TEAM,Juventus,85
+TEAM,Borussia Dortmund,85
+TEAM,Chelsea,84
+TEAM,Tottenham,84
+TEAM,Benfica,83
+TEAM,Porto,83
+ENDLEAGUE
